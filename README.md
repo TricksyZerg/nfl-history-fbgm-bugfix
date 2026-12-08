@@ -15,7 +15,7 @@
   <a href="https://github.com/JenZiMiBruh/nfl-history-fbgm/issues/new/choose">🐞 Report a bug</a>
 </h3>
 
-<p align="center"><b>Every NFL season since 1966 for <a href="https://football-gm.com">Football GM</a>.</b> Real players with ratings built from their real careers, real schedules and drafts, every logo and jersey switching on the real date, and the things that really happened: moves, expansions, retirements, comebacks and suspensions.</p>
+<p align="center"><b>This fork aims to fix some of the bugs on the main branch temporarily to allow gameplay past critical bugs.</p>
 
 ---
 
