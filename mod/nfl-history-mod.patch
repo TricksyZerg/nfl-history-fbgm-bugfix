@@ -16464,7 +16464,19 @@ index dd727b3c3..ecbb6c649 100644
  import http from "node:http";
  import path from "node:path";
  import os from "node:os";
-@@ -115,6 +116,7 @@ const PREFIXES_STATIC = [
+@@ -18,9 +19,11 @@ const mimeTypes: Record<string, string> = {
+ 	".js": "text/javascript",
+ 	".json": "application/json",
+ 	".map": "application/json",
++	".md": "text/markdown; charset=utf-8",
+ 	".png": "image/png",
+ 	".svg": "image/svg+xml",
+ 	".webmanifest": "application/manifest+json",
++	".webp": "image/webp",
+ 	".woff": "font/woff",
+ 	".woff2": "font/woff2",
+ };
+@@ -115,6 +118,7 @@ const PREFIXES_STATIC = [
  	"/gen/",
  	"/ico/",
  	"/img/",
@@ -16472,7 +16484,7 @@ index dd727b3c3..ecbb6c649 100644
  	"/manifest",
  
  	// Not worth the confusion unless the service worker is being worked on
-@@ -183,6 +185,36 @@ export const startServer = async ({
+@@ -183,6 +187,36 @@ export const startServer = async ({
  
  		const { pathname } = new URL(req.url!, localUrl);
  
