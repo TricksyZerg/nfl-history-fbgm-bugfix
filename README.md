@@ -19,14 +19,6 @@
 
 ---
 
-## 🎬 The trailer
-
-<p align="center"><a href="https://youtu.be/osboZgSy4L8"><img src="https://img.youtube.com/vi/osboZgSy4L8/maxresdefault.jpg" alt="NFL History: Official Trailer" width="100%"></a></p>
-
-<p align="center"><b><a href="https://youtu.be/osboZgSy4L8">▶ Watch the trailer</a></b> · Premieres Thursday, Nov. 12 at 12:00 PM ET</p>
-
----
-
 ## Pick how you play
 
 <table>
